@@ -37,7 +37,7 @@ describe('RecoClient', () => {
       });
 
       expect(mockedAxios.create).toHaveBeenCalledWith({
-        baseURL: 'https://reco-api.mioren.com/api/v1/projects/test-project-id',
+        baseURL: 'https://api.recowave.com/api/v1/projects/test-project-id',
         timeout: 10000,
         headers: {
           'x-api-key': 'test-api-key',
