@@ -17,7 +17,7 @@ import { RecoClient } from '@recowave/sdk';
 
 const client = new RecoClient({
   apiKey: 'YOUR_API_KEY',
-  baseUrl: 'https://reco-api.mioren.com' // Optional
+  baseUrl: 'https://api.recowave.com' // Optional
 });
 
 // Get Recommendations

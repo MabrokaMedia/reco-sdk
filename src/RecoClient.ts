@@ -49,7 +49,7 @@ export class RecoClient {
     let baseURL = options.baseUrl;
     
     if (!baseURL) {
-      const defaultHost = 'https://reco-api.mioren.com';
+      const defaultHost = 'https://api.recowave.com';
       if (options.projectId) {
         baseURL = `${defaultHost}/api/v1/projects/${options.projectId}`;
       } else {
