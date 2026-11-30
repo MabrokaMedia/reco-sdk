@@ -1,7 +1,7 @@
 /**
- * Reco SDK Types
+ * Recowave SDK Types
  * 
- * Core type definitions for the Reco recommendation API SDK.
+ * Core type definitions for the Recowave recommendation API SDK.
  * These types can be imported and used by any project that uses this SDK.
  */
 

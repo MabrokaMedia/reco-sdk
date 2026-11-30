@@ -10,9 +10,9 @@ import {
 } from './types';
 
 /**
- * Reco SDK Client
+ * Recowave SDK Client
  * 
- * Main client class for interacting with the Reco recommendation API.
+ * Main client class for interacting with the Recowave recommendation API.
  * Provides fully-typed methods for items, users, interactions, and recommendations.
  * 
  * @example

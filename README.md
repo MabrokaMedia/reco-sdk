@@ -1,11 +1,11 @@
-# @reco/sdk
+# @recowave/sdk
 
-Official TypeScript SDK for the Reco (Recombe) API.
+Official TypeScript SDK for the [Recowave](https://recowave.com) recommendation API.
 
 ## Installation
 
 ```bash
-npm install @reco/sdk
+npm install @recowave/sdk
 ```
 
 ## Usage
@@ -13,11 +13,11 @@ npm install @reco/sdk
 Initialize the client with your API key.
 
 ```typescript
-import { RecoClient } from '@reco/sdk';
+import { RecoClient } from '@recowave/sdk';
 
 const client = new RecoClient({
   apiKey: 'YOUR_API_KEY',
-  baseUrl: 'https://api.recombe.ai' // Optional
+  baseUrl: 'https://reco-api.mioren.com' // Optional
 });
 
 // Get Recommendations
